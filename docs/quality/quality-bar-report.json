@@ -1,0 +1,274 @@
+{
+  "buildConfiguration" : "debug",
+  "finishedAt" : "2026-12-20T02:02:02Z",
+  "gitSha" : "d32f1e6d3581061d658f409850d0a36e98f01b10",
+  "issue" : "#440",
+  "machine" : "Mac17,7",
+  "osVersion" : "Version 26.6.2 (Build 25G83)",
+  "resources" : {
+    "rss_end_mb" : 30.234375,
+    "rss_start_mb" : 13.703125,
+    "suite_wall_seconds" : 3.110421061515808
+  },
+  "startedAt" : "2026-12-20T02:01:59Z",
+  "steps" : [
+    {
+      "detail" : "methods=488",
+      "durationMs" : 1,
+      "group" : "A-launch",
+      "id" : "rpc.discover",
+      "ok" : true
+    },
+    {
+      "detail" : "local-mode auth.login OK (tid=local)",
+      "durationMs" : 23,
+      "group" : "A-launch",
+      "id" : "auth.bootstrap",
+      "ok" : true
+    },
+    {
+      "detail" : "status=?",
+      "durationMs" : 2011,
+      "group" : "A-launch",
+      "id" : "mlx.health",
+      "ok" : true
+    },
+    {
+      "detail" : "agents=13",
+      "durationMs" : 13,
+      "group" : "A-launch",
+      "id" : "agent.list",
+      "ok" : true
+    },
+    {
+      "detail" : "auth enforced: \/v1\/models rejected 401 without key (no key configured in environment — explicit limitation)",
+      "durationMs" : 111,
+      "group" : "A-launch",
+      "id" : "auth.guard",
+      "ok" : true
+    },
+    {
+      "detail" : "id=e94941d392c042d7",
+      "durationMs" : 2,
+      "group" : "B-session",
+      "id" : "session.create",
+      "ok" : true
+    },
+    {
+      "detail" : "persisted, chats=52",
+      "durationMs" : 2,
+      "group" : "B-session",
+      "id" : "session.list.verify",
+      "ok" : true
+    },
+    {
+      "detail" : "file written: \/var\/folders\/kp\/l6w8_qb116v5vlt_pgl5f_gh0000gn\/T\/quality-bar-A3CF0FB8\/flows\/7B850956-BCA4-461E-A814-36AA05EFC052.json",
+      "durationMs" : 3,
+      "group" : "C-store",
+      "id" : "flow.save",
+      "ok" : true
+    },
+    {
+      "detail" : "flows=1",
+      "durationMs" : 1,
+      "group" : "C-store",
+      "id" : "flow.list",
+      "ok" : true
+    },
+    {
+      "detail" : "snapshots=2",
+      "durationMs" : 3,
+      "group" : "C-store",
+      "id" : "flow.snapshot",
+      "ok" : true
+    },
+    {
+      "detail" : "restored name=qb-linear",
+      "durationMs" : 3,
+      "group" : "C-store",
+      "id" : "flow.restore",
+      "ok" : true
+    },
+    {
+      "detail" : "quarantined=1",
+      "durationMs" : 4,
+      "group" : "C-store",
+      "id" : "flow.corrupt.quarantine",
+      "ok" : true
+    },
+    {
+      "detail" : "summary=Hello Fusion!",
+      "durationMs" : 11,
+      "group" : "D-canvas",
+      "id" : "dag.linear",
+      "ok" : true
+    },
+    {
+      "detail" : "BRANCH_TRUE",
+      "durationMs" : 6,
+      "group" : "D-canvas",
+      "id" : "dag.condition.true",
+      "ok" : true
+    },
+    {
+      "detail" : "BRANCH_FALSE",
+      "durationMs" : 8,
+      "group" : "D-canvas",
+      "id" : "dag.condition.false",
+      "ok" : true
+    },
+    {
+      "detail" : "done-exit clean, summary=loop-done-false ticks=0",
+      "durationMs" : 3,
+      "group" : "D-canvas",
+      "id" : "dag.loop",
+      "ok" : true
+    },
+    {
+      "detail" : "cap enforced at 5 iterations, ticks=5",
+      "durationMs" : 1,
+      "group" : "D-canvas",
+      "id" : "dag.loop.cap",
+      "ok" : true
+    },
+    {
+      "detail" : "Hello Sub!",
+      "durationMs" : 6,
+      "group" : "D-canvas",
+      "id" : "dag.subflow",
+      "ok" : true
+    },
+    {
+      "detail" : "checkpoint persisted question=Approve deploy?",
+      "durationMs" : 3,
+      "group" : "D-canvas",
+      "id" : "dag.hitl.checkpoint",
+      "ok" : true
+    },
+    {
+      "detail" : "answered:approved",
+      "durationMs" : 4,
+      "group" : "D-canvas",
+      "id" : "dag.hitl.resume",
+      "ok" : true
+    },
+    {
+      "detail" : "explicit rejection: node type 'llm' not supported by backend 'local (use backend executor)'",
+      "durationMs" : 0,
+      "group" : "D-canvas",
+      "id" : "dag.unsupported.rejected",
+      "ok" : true
+    },
+    {
+      "detail" : "records=1 lastOk=true",
+      "durationMs" : 0,
+      "group" : "D-canvas",
+      "id" : "run.history.persisted",
+      "ok" : true
+    },
+    {
+      "detail" : "single-record diff rows=3 (only one run recorded)",
+      "durationMs" : 0,
+      "group" : "D-canvas",
+      "id" : "run.diff",
+      "ok" : true
+    },
+    {
+      "detail" : "tools=7",
+      "durationMs" : 1,
+      "group" : "E-mcp",
+      "id" : "mcp.tools.list",
+      "ok" : true
+    },
+    {
+      "detail" : "backendId=1aa85807b3e5414b",
+      "durationMs" : 2,
+      "group" : "F-backend",
+      "id" : "backend.graph.create",
+      "ok" : true
+    },
+    {
+      "detail" : "persisted, graphs=28",
+      "durationMs" : 4,
+      "group" : "F-backend",
+      "id" : "backend.graph.list.verify",
+      "ok" : true
+    },
+    {
+      "detail" : "events=2 summary=0 events",
+      "durationMs" : 133,
+      "group" : "F-backend",
+      "id" : "backend.graph.execute",
+      "ok" : true
+    },
+    {
+      "detail" : "updated=1aa85807b3e5414b",
+      "durationMs" : 15,
+      "group" : "F-backend",
+      "id" : "backend.graph.update",
+      "ok" : true
+    },
+    {
+      "detail" : "deleted and verified absent",
+      "durationMs" : 6,
+      "group" : "F-backend",
+      "id" : "backend.graph.delete",
+      "ok" : true
+    },
+    {
+      "detail" : "fresh client discover methods=488",
+      "durationMs" : 105,
+      "group" : "G-lifecycle",
+      "id" : "reconnect.second-client",
+      "ok" : true
+    },
+    {
+      "detail" : "cancel is explicit no-op for unknown run (no crash\/hang)",
+      "durationMs" : 0,
+      "group" : "G-lifecycle",
+      "id" : "cancel.run",
+      "ok" : true
+    },
+    {
+      "detail" : "fresh-executor resume: answered:yes",
+      "durationMs" : 11,
+      "group" : "G-lifecycle",
+      "id" : "resume.after-reload",
+      "ok" : true
+    },
+    {
+      "detail" : "explicit error: IPC 未连接",
+      "durationMs" : 401,
+      "group" : "G-lifecycle",
+      "id" : "unreachable.service.rejected",
+      "ok" : true
+    },
+    {
+      "detail" : "avg 1.9ms\/encode (200 nodes)",
+      "durationMs" : 19,
+      "group" : "H-perf",
+      "id" : "perf.encode.200nodes",
+      "ok" : true
+    },
+    {
+      "detail" : "fast path active at 100 nodes",
+      "durationMs" : 0,
+      "group" : "H-perf",
+      "id" : "perf.canvas.fastpath",
+      "ok" : true
+    },
+    {
+      "detail" : "suite process RSS 30.2MB",
+      "durationMs" : 0,
+      "group" : "H-perf",
+      "id" : "resource.rss",
+      "ok" : true
+    }
+  ],
+  "suite" : "desktop-quality-bar",
+  "summary" : {
+    "completed" : 36,
+    "failed" : 0,
+    "passed" : 36
+  }
+}
