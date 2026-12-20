@@ -284,6 +284,9 @@ enum RPCMethod {
     // MARK: - rpc
     static let rpcDiscover = "rpc.discover"
 
+    // MARK: - auth (local-mode bootstrap: exchange daemon apikey for a local JWT)
+    static let authLogin = "auth.login"
+
     // MARK: - session
     static let sessionList = "session.list"
 

@@ -31,5 +31,19 @@ let package = Package(
             dependencies: ["FusionStudio"],
             path: "Tests/IntegrationTests"
         ),
+        // #440 standing quality bar: production evidence harness (real IPC + filesystem).
+        //   Compiles the same app sources (AppSources symlink) minus the SwiftUI @main entry,
+        //   so the suite drives the REAL production code paths, not a re-implementation.
+        .executableTarget(
+            name: "QualityBarSuite",
+            path: "Scripts/quality",
+            exclude: [
+                "AppSources/Resources/Info.plist",
+                "AppSources/Resources/monaco-dist",
+                "AppSources/Resources/img",
+                "AppSources/FusionStudioApp.swift",
+            ],
+            sources: ["QualityBarSuite.swift", "AppSources"]
+        ),
     ]
 )
