@@ -1,153 +1,153 @@
 {
   "buildConfiguration" : "debug",
-  "finishedAt" : "2026-12-20T01:41:49Z",
-  "gitSha" : "5792f98d799616d7d04997c6392e4d89f6f48b5f",
+  "finishedAt" : "2026-12-20T02:02:02Z",
+  "gitSha" : "d32f1e6d3581061d658f409850d0a36e98f01b10",
   "issue" : "#440",
   "machine" : "Mac17,7",
   "osVersion" : "Version 26.6.2 (Build 25G83)",
   "resources" : {
-    "rss_end_mb" : 30.03125,
-    "rss_start_mb" : 13.640625,
-    "suite_wall_seconds" : 1.9417489767074585
+    "rss_end_mb" : 30.234375,
+    "rss_start_mb" : 13.703125,
+    "suite_wall_seconds" : 3.110421061515808
   },
-  "startedAt" : "2026-12-20T01:41:47Z",
+  "startedAt" : "2026-12-20T02:01:59Z",
   "steps" : [
     {
       "detail" : "methods=488",
-      "durationMs" : 0,
+      "durationMs" : 1,
       "group" : "A-launch",
       "id" : "rpc.discover",
       "ok" : true
     },
     {
       "detail" : "local-mode auth.login OK (tid=local)",
-      "durationMs" : 8,
+      "durationMs" : 23,
       "group" : "A-launch",
       "id" : "auth.bootstrap",
       "ok" : true
     },
     {
       "detail" : "status=?",
-      "durationMs" : 1240,
+      "durationMs" : 2011,
       "group" : "A-launch",
       "id" : "mlx.health",
       "ok" : true
     },
     {
       "detail" : "agents=13",
-      "durationMs" : 1,
+      "durationMs" : 13,
       "group" : "A-launch",
       "id" : "agent.list",
       "ok" : true
     },
     {
       "detail" : "auth enforced: \/v1\/models rejected 401 without key (no key configured in environment — explicit limitation)",
-      "durationMs" : 17,
+      "durationMs" : 111,
       "group" : "A-launch",
       "id" : "auth.guard",
       "ok" : true
     },
     {
-      "detail" : "id=7001f8417b1e498e",
-      "durationMs" : 0,
+      "detail" : "id=e94941d392c042d7",
+      "durationMs" : 2,
       "group" : "B-session",
       "id" : "session.create",
       "ok" : true
     },
     {
-      "detail" : "persisted, chats=51",
-      "durationMs" : 1,
+      "detail" : "persisted, chats=52",
+      "durationMs" : 2,
       "group" : "B-session",
       "id" : "session.list.verify",
       "ok" : true
     },
     {
-      "detail" : "file written: \/var\/folders\/kp\/l6w8_qb116v5vlt_pgl5f_gh0000gn\/T\/quality-bar-BE434DEE\/flows\/3D6B3A97-E498-4562-A711-2413E8CD84F2.json",
-      "durationMs" : 1,
+      "detail" : "file written: \/var\/folders\/kp\/l6w8_qb116v5vlt_pgl5f_gh0000gn\/T\/quality-bar-A3CF0FB8\/flows\/7B850956-BCA4-461E-A814-36AA05EFC052.json",
+      "durationMs" : 3,
       "group" : "C-store",
       "id" : "flow.save",
       "ok" : true
     },
     {
       "detail" : "flows=1",
-      "durationMs" : 0,
+      "durationMs" : 1,
       "group" : "C-store",
       "id" : "flow.list",
       "ok" : true
     },
     {
       "detail" : "snapshots=2",
-      "durationMs" : 0,
+      "durationMs" : 3,
       "group" : "C-store",
       "id" : "flow.snapshot",
       "ok" : true
     },
     {
       "detail" : "restored name=qb-linear",
-      "durationMs" : 0,
+      "durationMs" : 3,
       "group" : "C-store",
       "id" : "flow.restore",
       "ok" : true
     },
     {
       "detail" : "quarantined=1",
-      "durationMs" : 1,
+      "durationMs" : 4,
       "group" : "C-store",
       "id" : "flow.corrupt.quarantine",
       "ok" : true
     },
     {
       "detail" : "summary=Hello Fusion!",
-      "durationMs" : 2,
+      "durationMs" : 11,
       "group" : "D-canvas",
       "id" : "dag.linear",
       "ok" : true
     },
     {
       "detail" : "BRANCH_TRUE",
-      "durationMs" : 1,
+      "durationMs" : 6,
       "group" : "D-canvas",
       "id" : "dag.condition.true",
       "ok" : true
     },
     {
       "detail" : "BRANCH_FALSE",
-      "durationMs" : 0,
+      "durationMs" : 8,
       "group" : "D-canvas",
       "id" : "dag.condition.false",
       "ok" : true
     },
     {
       "detail" : "done-exit clean, summary=loop-done-false ticks=0",
-      "durationMs" : 0,
+      "durationMs" : 3,
       "group" : "D-canvas",
       "id" : "dag.loop",
       "ok" : true
     },
     {
       "detail" : "cap enforced at 5 iterations, ticks=5",
-      "durationMs" : 0,
+      "durationMs" : 1,
       "group" : "D-canvas",
       "id" : "dag.loop.cap",
       "ok" : true
     },
     {
       "detail" : "Hello Sub!",
-      "durationMs" : 2,
+      "durationMs" : 6,
       "group" : "D-canvas",
       "id" : "dag.subflow",
       "ok" : true
     },
     {
       "detail" : "checkpoint persisted question=Approve deploy?",
-      "durationMs" : 1,
+      "durationMs" : 3,
       "group" : "D-canvas",
       "id" : "dag.hitl.checkpoint",
       "ok" : true
     },
     {
       "detail" : "answered:approved",
-      "durationMs" : 1,
+      "durationMs" : 4,
       "group" : "D-canvas",
       "id" : "dag.hitl.resume",
       "ok" : true
@@ -175,49 +175,49 @@
     },
     {
       "detail" : "tools=7",
-      "durationMs" : 0,
+      "durationMs" : 1,
       "group" : "E-mcp",
       "id" : "mcp.tools.list",
       "ok" : true
     },
     {
-      "detail" : "backendId=5bea454314fb44a4",
-      "durationMs" : 1,
+      "detail" : "backendId=1aa85807b3e5414b",
+      "durationMs" : 2,
       "group" : "F-backend",
       "id" : "backend.graph.create",
       "ok" : true
     },
     {
-      "detail" : "persisted, graphs=29",
-      "durationMs" : 1,
+      "detail" : "persisted, graphs=28",
+      "durationMs" : 4,
       "group" : "F-backend",
       "id" : "backend.graph.list.verify",
       "ok" : true
     },
     {
       "detail" : "events=2 summary=0 events",
-      "durationMs" : 9,
+      "durationMs" : 133,
       "group" : "F-backend",
       "id" : "backend.graph.execute",
       "ok" : true
     },
     {
-      "detail" : "updated=5bea454314fb44a4",
-      "durationMs" : 0,
+      "detail" : "updated=1aa85807b3e5414b",
+      "durationMs" : 15,
       "group" : "F-backend",
       "id" : "backend.graph.update",
       "ok" : true
     },
     {
       "detail" : "deleted and verified absent",
-      "durationMs" : 1,
+      "durationMs" : 6,
       "group" : "F-backend",
       "id" : "backend.graph.delete",
       "ok" : true
     },
     {
       "detail" : "fresh client discover methods=488",
-      "durationMs" : 102,
+      "durationMs" : 105,
       "group" : "G-lifecycle",
       "id" : "reconnect.second-client",
       "ok" : true
@@ -231,7 +231,7 @@
     },
     {
       "detail" : "fresh-executor resume: answered:yes",
-      "durationMs" : 2,
+      "durationMs" : 11,
       "group" : "G-lifecycle",
       "id" : "resume.after-reload",
       "ok" : true
@@ -244,21 +244,21 @@
       "ok" : true
     },
     {
-      "detail" : "avg 0.9ms\/encode (200 nodes)",
-      "durationMs" : 9,
+      "detail" : "avg 1.9ms\/encode (200 nodes)",
+      "durationMs" : 19,
       "group" : "H-perf",
       "id" : "perf.encode.200nodes",
       "ok" : true
     },
     {
       "detail" : "fast path active at 100 nodes",
-      "durationMs" : 3,
+      "durationMs" : 0,
       "group" : "H-perf",
       "id" : "perf.canvas.fastpath",
       "ok" : true
     },
     {
-      "detail" : "suite process RSS 30.0MB",
+      "detail" : "suite process RSS 30.2MB",
       "durationMs" : 0,
       "group" : "H-perf",
       "id" : "resource.rss",
