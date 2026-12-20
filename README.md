@@ -20,7 +20,7 @@ source_of_truth:
   <img src="https://img.shields.io/badge/Swift-5.9-red" alt="Swift">
   <img src="https://img.shields.io/badge/Rust-2021-purple" alt="Rust">
   <img src="https://img.shields.io/badge/license-Apache%202.0-blue" alt="License">
-  <img src="https://img.shields.io/badge/status-V0.1.68--beta-yellow" alt="V0.1.68-beta">
+  <img src="https://img.shields.io/badge/status-V0.1.69--beta-yellow" alt="V0.1.69-beta">
   <img src="https://img.shields.io/badge/modules-27-success" alt="27 Modules">
 </div>
 
@@ -565,6 +565,15 @@ Key design points (fusion-studio reuses the **external** fusion-mlx, it does
 ---
 
 ## 📋 Changelog
+
+### v0.1.69 — #440 standing quality bar: first 36-step baseline (2026-12-20)
+
+Delivers the first baseline for #440 (standing quality bar for the desktop surface). The issue stays open for recurring evidence.
+
+- **QualityBarSuite evidence harness** — new fail-closed SPM executable that compiles the real production sources and drives live services: daemon UDS (`IPCClient`), backend graph service (`AgentBridge`/`AgentStudioExecutor`), canvas workflow engine (`LocalGraphInterpreter`/`LocalExecutor`), flow store and MCP tool surface. No mocks, no simulator (PR #441).
+- **36/36 baseline passed** — 8 step groups mapped to the six #440 win conditions: launch/auth bootstrap, session lifecycle (verified through owning `chat.list`), filesystem-backed flow store CRUD + snapshots + corrupt quarantine, canvas DAG execution (linear/conditional/loop cap/subflow/HITL checkpoint+resume/unsupported rejection/run history/diff), backend graph create-list-execute-update-delete, lifecycle recovery, perf + RSS.
+- **Machine-readable evidence** — `docs/quality/quality-bar-report.json` committed per run; `docs/quality/README.md` documents run instructions, win-condition mapping, and explicit environment limitations (e.g. MLX auth key absent → guard asserted via unauthenticated 401).
+- **RPC surface** — added the `auth.login` constant (`RPCMethod`, F-I3) for local-mode daemon bootstrap.
 
 ### v0.1.68 — Audit 2026-11-26 residuals: .gitignore hardening + verified test signal (2026-11-27)
 
