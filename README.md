@@ -22,6 +22,9 @@ source_of_truth:
   <img src="https://img.shields.io/badge/license-Apache%202.0-blue" alt="License">
   <img src="https://img.shields.io/badge/status-V0.1.69--beta-yellow" alt="V0.1.69-beta">
   <img src="https://img.shields.io/badge/modules-27-success" alt="27 Modules">
+
+A unified native macOS AI desktop client (SwiftUI): chat, AI agents, workflows, local model serving and service management in one app for Apple Silicon.
+
 </div>
 
 <p align="center">**⚡ Fusion Studio**</p>
